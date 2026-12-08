@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+:root{font-family:Inter,Arial,sans-serif;color:#171923}
+body{margin:0;padding:24px 14px 34px;background:#f3f4f8}
+.page{width:min(100%,850px);margin:auto}
+.hero{text-align:center;margin:2px 0 23px}
+.hero h1{margin:0;color:#2878f6;font-size:clamp(20px,4vw,32px);line-height:1.04;letter-spacing:-.4px;font-weight:900}
+.hero p{margin:4px 0 0;font-size:9px;font-weight:800}
+.button-card{position:relative;width:min(100%,620px);min-height:105px;margin:0 auto 13px;padding:23px 14px 13px;border-radius:13px;background:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.button-card h2{font-size:clamp(10px,1.8vw,14px);font-weight:800;margin:0 0 15px}
+.basic-btn{width:136px;height:39px;border:0;border-radius:6px;background:linear-gradient(110deg,#2860ed,#2563eb);color:white;display:flex;align-items:center;justify-content:center;gap:8px;font:600 9px Inter,Arial,sans-serif;cursor:pointer;box-shadow:0 3px 6px rgba(37,99,235,.18);transition:transform .2s,filter .2s,box-shadow .2s}
+.basic-btn svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.basic-btn:hover{filter:brightness(1.08);transform:translateY(-2px);box-shadow:0 6px 12px rgba(37,99,235,.24)}
+.basic-btn:active{transform:translateY(1px)}
+.premium-card{min-height:108px}
+.premium-btn{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:8px;width:170px;height:48px;padding:6px 13px;border:1px solid rgba(255,255,255,.35);border-radius:12px;background:linear-gradient(145deg,#818cf8 0%,#6366f1 45%,#4f46e5 100%);color:#fff;font:600 10px Inter,Arial,sans-serif;cursor:pointer;box-shadow:inset 0 2px 3px rgba(255,255,255,.35),inset 0 -3px 5px rgba(49,46,129,.25),0 7px 8px #3730a3,0 12px 20px rgba(79,70,229,.22);transition:all .25s ease}
+.premium-btn:before{content:"";position:absolute;z-index:-1;inset:1px;border-radius:inherit;background:linear-gradient(180deg,rgba(255,255,255,.16),transparent 45%);pointer-events:none}
+.premium-icon{width:27px;height:27px;display:grid;place-items:center;flex:0 0 27px;background:linear-gradient(145deg,#818cf8 0%,#6366f1 45%,#4f46e5 100%);border:1px solid rgba(255,255,255,.35);border-radius:8px;box-shadow:inset 0 3px 6px rgba(49,46,129,.3),inset 0 -1px 2px rgba(255,255,255,.15),0 1px 0 #3730a3,0 3px 6px rgba(79,70,229,.18)}
+.premium-icon svg{width:14px;height:14px;fill:none;stroke:white;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.premium-text{position:relative}
+.premium-btn:hover{transform:translateY(-5px);filter:saturate(1.12) brightness(1.04);box-shadow:inset 0 2px 4px rgba(255,255,255,.4),inset 0 -3px 5px rgba(49,46,129,.2),0 10px 0 #3730a3,0 17px 26px rgba(79,70,229,.3)}
+.premium-btn:active{transform:translateY(6px);filter:brightness(.97);box-shadow:inset 0 2px 4px rgba(255,255,255,.3),0 1px 0 #3730a3,0 3px 7px rgba(79,70,229,.2)}
+.button-status{min-height:10px;margin:8px 0 0;font-size:9px;color:#7c8494}
+footer{text-align:center;color:#2878f6;font-size:clamp(14px,2.7vw,21px);font-weight:900;margin:17px 0 0}
+.code-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:19px auto 0;max-width:850px}
+.code-window{min-width:0;background:#1e1e1e;color:#d4d4d4;border:1px solid #3e3e44;overflow:hidden}
+.window-head{height:23px;display:flex;align-items:center;gap:5px;padding:0 8px;position:relative}
+.window-head i{width:8px;height:8px;border-radius:50%;background:#ff5f57}.window-head i:nth-child(2){background:#ffbd2e}.window-head i:nth-child(3){background:#28c840}
+.window-head b{position:absolute;left:50%;transform:translateX(-50%);font-size:8px;color:#aaa}
+.code-window pre{margin:0;padding:8px;font:6.8px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.code-window em{font-style:normal;color:#a9d5ff}
+.full-code{grid-column:1/-1}
+button:focus-visible{outline:3px solid #93c5fd;outline-offset:3px}
+@media(max-width:560px){body{padding:20px 9px}.button-card{max-width:390px}.code-grid{grid-template-columns:1fr}.full-code{grid-column:auto}.code-window pre{font-size:7.5px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
